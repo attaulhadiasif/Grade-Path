@@ -1,16 +1,31 @@
-# gradepath
+# GradePath 📊
 
-A new Flutter project.
+GradePath is a Flutter mobile app designed to help students track their CGPA, analyze academic performance, and predict future grades. It provides clear insights into current standings and allows students to simulate possible outcomes to plan their studies effectively.
+
+---
+
+## Features
+
+- **CGPA Tracker** – Track your cumulative and semester-wise GPA.
+- **Analytics Dashboard** – Visual graphs and charts to understand performance trends.
+- **Prediction Tool** – Estimate future GPA based on hypothetical scores.
+- **Assumed vs. Realistic CGPA** – Compare target CGPA with realistic expectations.
+- **User-Friendly UI** – Clean and intuitive interface for quick navigation.
+
+---
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter SDK installed ([Flutter installation guide](https://flutter.dev/docs/get-started/install))
+- Android Studio or VS Code with Flutter plugin
+- Emulator or physical device for testing
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Installation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone the repository:
+
+```bash
+git clone https://github.com/<your-username>/GradePath.git
+cd GradePath
